@@ -6,7 +6,7 @@
         "test:unit": "phpunit -c phpunit.xml.dist --testsuite unit",
         "test:integration": "phpunit -c phpunit.xml.dist --testsuite integration"
     },
-    "type": "library",
+    "type": "wordpress-theme",
     "license": "MIT",
     "authors": [
         {
@@ -18,7 +18,6 @@
         "php": ">=7.3",
         "ext-pdo": "*",
         "ext-json": "*",
-        "illuminate/database": "^8.0",
         "geo-io/wkb-parser": "^1.0",
         "jmikola/geojson": "^1.0"
     },
